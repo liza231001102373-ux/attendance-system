@@ -1,0 +1,57 @@
+{
+  "students": [
+    {
+      "studentId": "STU2373",
+      "name": "liza maity",
+      "department": "Computer Science",
+      "semester": "Semester 1",
+      "section": "A",
+      "email": "liza@gmail.com",
+      "id": "CC8-6sv9vwk"
+    },
+    {
+      "id": "J3Pq9aUVDdI",
+      "studentId": "STU2360",
+      "name": "shilpi pal",
+      "department": "Mechanical",
+      "semester": "Semester 8",
+      "section": "C",
+      "email": "shilpi@gmail.com"
+    }
+  ],
+  "attendance": [
+    {
+      "studentId": "STU2360",
+      "studentName": "shilpi pal",
+      "department": "Mechanical",
+      "semester": "Semester 8",
+      "section": "C",
+      "subject": "Mathematics",
+      "date": "2026-12-12",
+      "status": "P",
+      "id": "u9cbAD7yW1g"
+    },
+    {
+      "studentId": "STU2373",
+      "studentName": "liza maity",
+      "department": "Computer Science",
+      "semester": "Semester 1",
+      "section": "A",
+      "subject": "Computer Networks",
+      "date": "2026-12-12",
+      "status": "P",
+      "id": "2rl1DExqkb0"
+    },
+    {
+      "studentId": "STU2360",
+      "studentName": "shilpi pal",
+      "department": "Mechanical",
+      "semester": "Semester 8",
+      "section": "C",
+      "subject": "Mathematics",
+      "date": "2026-12-13",
+      "status": "P",
+      "id": "WvLEpWTPOsM"
+    }
+  ]
+}
