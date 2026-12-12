@@ -28,7 +28,7 @@ import {
 
 import "./App.css";
 
-const API = "http://localhost:3001";
+const API = "http://127.0.0.1:3001";
 
 const subjects = [
   "Artificial Intelligence",
